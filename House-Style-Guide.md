@@ -1,1 +1,293 @@
-Mostly _Chicago Manual of Style_ 17th edition but also some other things
+# House Style Guide
+
+This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the _Chicago Manual of Style_ (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein press-specific rules. For any items not covered or needing further clarification, contact your production editor.
+
+## Spelling
+The press generally defers to Merriam-Webster (M-W, 11th edition) for spelling. You will also find a short specialized word list at the back of this guide.
+* When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
+* Retain British spelling only for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force) and in quoted material. In all other instances, conform British spelling to American.
+* Italics are only used for the first occurrence of a non-English term not found in M-W. 
+
+## Organization
+Many of these issues will be handled by the production editor upon manuscript transmittal. They will likely be addressed to the author or volume editor in the Word document itself.
+* Ensure that the table of contents is consistent in formatting, that is, chapters are either one part (title) or two parts (title/subtitle).
+* Epigraphs open all chapters or none at all. They should not follow subheadings within the text, which can complicate the design. 
+* Note numbers attached to the attribution line of an epigraph will be moved to the notes section, to appear as an unnumbered note before note 1.
+* Opening subheadings (e.g., Introduction) will be deleted to avoid redundancy.
+* Heads should follow logical progression. Do not skip levels of head, A to C, for example. 
+* Do not stack subheadings, that is, have a b-head immediately following an a-head. Text should be inserted between the subheadings. 
+* Contributor bios should be consistent in style, length, and inclusion of elements. Include publishers for books when possible. Do not include email addresses or other contact information.
+* Limit running heads to forty characters with spaces.
+
+## Hyphenation
+* For compound words, close up as much as possible, especially prefixes such as counter, cyber, multi, non, post, pre, pro, and re. For more examples, see CMOS’s hyphenation table (7.89).
+* Exceptions are made for some contiguous consonants or vowels or for possible ambiguity (e.g., recover vs. re-cover).
+* Open compound modifiers that are obvious to the reader are not hyphenated (e.g., life cycle stages, social policy choices, but social-scientific evidence).
+* Do not hyphenate adverbs that end in -ly (e.g., economically feasible group).
+* For a compound adjective in which one of the elements consists of two or more words, use an en dash (e.g., post–World War II era).
+* For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).
+
+## Punctuation
+* Insert serial comma (see CMOS 6.19).
+* Silently replace double spaces with single spaces after terminal punctuation.
+* No comma before Jr. and Sr.
+* Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
+* No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
+
+## Capitalization
+Because of the sheer scope of capitalization, a discussion here will be limited to the following global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly (8.1).
+* Use headline-style for titles and subheadings. See CMOS 8.159.
+* References in the text to sections of the book should be in lowercase (e.g., preface, chapter 1, appendix A, bibliography).
+* Modified titles or titles used in apposition are lowercase (e.g., US secretary of state John Kerry).
+* Full names of governmental bodies are capitalized but generic terms are lowercased (e.g., the State Department, but the department).
+* For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
+* The first word after a colon is capitalized if the colon is introducing two or more related sentences (see CMOS 6.63).
+
+## Style
+* Do not use underlining to stand in for italics.
+* Italics and quotations are used sparingly and should seldom be used for emphasis or irony.
+* Italics indicate words and phrases used as words (e.g., “The word word was used . . .”). See CMOS 7.63.
+* Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
+* Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
+
+TITLES AND DEGREES
+•	Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
+•	For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
+
+Françoise Meltzer, professor of comparative literature
+but
+Anthony Grafton, Dodge Professor of History, Princeton University
+•	Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
+•	Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
+•	Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
+
+QUOTATIONS
+•	Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations.
+•	Use the three- or four-dot method for ellipses. Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
+•	To indicate an omission within a quoted sentence, use three dots. For one or more sentences, use four dots. Do not use ellipses at the beginning or end of a quotation (CMOS 13.52).
+•	It is okay to silently correct the capitalization of the first letter in a quotation. Other permissible changes to quotations can be found in CMOS 13.7.
+
+GENDER NEUTRAL LANGUAGE
+For elegant solutions on how to rewrite for gender neutrality, consult CMOS 5.255. See also CMOS 5.254.
+
+MILITARY
+•	Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
+•	The term marine can be capitalized contrary to CMOS if the author prefers.
+•	Following CMOS 8.112, words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army”). 
+
+SOURCE CITATIONS
+•	In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see CMOS 14.34). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
+•	Do not allow id. or supra.
+•	Do not allow endnote locators in the middle of sentences or immediately following the chapter title, chapter subtitle, or text heading. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
+•	Forthcoming should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
+
+NUMBERS
+•	Spell out zero through one hundred (CMOS 9.2). Be aware of the exception to this rule (CMOS 9.7).
+•	Elide digits according to CMOS 9.61.
+•	Use an en dash with number or date ranges.
+•	Place letters in ordinals on the baseline; do not superscript them.
+•	References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See CMOS 8.180.
+
+ABBREVIATIONS
+•	Remove abbreviations that appear only once in the text from the list of abbreviations. 
+•	Make sure a list of abbreviations is alphabetized by abbreviation.
+•	Do not use i.e. or e.g. except parenthetically or in notes.
+•	Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP).
+•	Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
+•	Although US can now be spelled out or abbreviated as a noun in the text (see CMOS 10.32), authors should be consistent and we suggest “United States” for the noun and “US for the modifier.
+
+LANGUAGES OTHER THAN ENGLISH
+For non-English works, different punctuation and capitalization rules may apply. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
+•	For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See CMOS 11.77. If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
+•	Non-English proper nouns used in an English context should not be italicized (streets, cities, organizations, etc.). See CMOS 11.4.
+•	Capitalizations of titles and headings in non-English text should follow the norms of that language. 
+•	Punctuation of non-English text should follow the norms of that language.
+•	In non-English text, maintain accents and diacritics as they appear in that language.
+•	When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
+
+COMPOSITION AND PROOFREADING
+•	For hyphenated compounds, break at the end of the line at the hard hyphen only.
+•	Stacks: mark hyphens at the end of four or more consecutive lines.
+•	Orphans: do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
+•	Widows: a paragraph that flows to the top of a new page should have a minimum of two lines on the new page. (A beginning paragraph with one line at the bottom of a page is permissible.)
+•	Recto or verso page flow: elements in the front matter and back matter should begin on a new recto. Chapter openers in edited volumes will usually be right-hand starts, whereas single-author books have chapters starting recto or verso, as it flows.
+•	Minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages.
+•	Pages with only an illustration and no text should not contain a folio and running head.
+•	Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
+•	Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
+ 
+TERMS
+
+acknowledgment
+adviser (preferred over advisor)
+African American (n., adj.)
+Alliance (when referring to NATO)
+al-Qaeda (or follow style as set forth by authors); Al-Qaeda (when it begins a sentence)
+appendixes (not appendices)
+Army, the (US); but armies, armed forces, a nation and its army
+
+Ba’ath
+Ba’athist
+best seller (n.) / best-selling (adj.)
+Black Power movement
+buildup (n.)
+burden-sharing (n., adj.)
+
+capacity-building (n., adj.)
+capital; Capitol (building)
+cease-fire (n., adj.)
+cellphone
+Central Command (not preceded by the; but the US Central Command)
+Charter (when referring to the UN Charter)
+church (general)
+Church (specific with Catholic, Polish, Spanish, etc.)
+Church-state relationships
+Coalition, the (referring to the United States and its allies in the Iraq war)
+cold war (in the generic sense)
+Cold War, the (referring to the conflict between the United States and Russia)
+commander in chief
+comprising (means embracing, so the whole comprises the parts)
+conflict prevention (n., adj.)
+conflict resolution (n., adj.) 
+Congress; congressional
+conscientization
+Constitution (US); constitutional
+cost-benefit calculations
+coprofessionals (closed)
+
+data (sing.)
+database
+DC, as in Washington, DC (no periods)
+decadelong
+decision-maker (n.)
+decision-making (n., adj.)
+
+Earth, the (for scientific references)
+Eastern Europe (post–World War II region)
+ebook
+editor in chief
+email
+euro (rather than Euro)
+executive branch, the
+exodus (general, “an exodus”)
+Exodus (specific to biblical, “Exodus motif”)
+
+firsthand
+flare-up (n.)
+follow-on
+foreign policy maker
+foreword
+forgo (in the sense of forfeit, rather than forego)
+Freedom Riders
+Freedom Summer
+front line (n.) / front-line (adj.)
+full-scale
+
+General Clark; Gen. Richard Clark
+Gentile
+Georgetown University Press; the press
+global South
+Goldwater-Nichols process (hyphenated; an en dash is not used here)
+Greater Middle East
+guarantors
+Gulf War
+
+half dozen (rather than half-dozen)
+Hamas (rather than HAMAS)
+health care (n., adj.)
+Hezbollah
+
+imaginary, imaginaries (n., the set of values, institutions, laws, and symbols common to a particular social group and the corresponding society)
+in-country
+industrial countries (rather than industrialized countries, except where the process of industrialization is being discussed)
+Industrial Revolution, the
+information age, the 
+Internet interstate
+intrastate 
+Iraqi army, the (lowercase because this is not its proper name)
+Iron Curtain
+
+jihad
+judgment
+
+Kyoto Protocol, the (full name is the Kyoto Protocol to the United Nations Framework Convention on Climate Change)
+
+large-scale
+leadership (sing.)
+left, left-wing (adj.)
+leftist, leftism
+life and death
+long-standing
+long-term (adj.)
+longtime
+
+marine (GUP preferred spelling)
+mass (general); Mass (religious service)
+matériel
+member country (countries)
+member nation(s)
+member state(s)
+metaethical
+metatheoretical
+mind-set
+must read
+
+nation-building
+nation-state
+
+okay (not OK)
+online
+op-ed (n., adj.)
+out of area (hyphenated only when used as an adj.)
+
+peace building (n., adj.)
+peacekeeping (n., adj.)
+peacemaking (n., adj.)
+peace operations
+policymaker; foreign policy maker
+policymaking (n.)
+policymaking event (adj.)
+pro-choice (adj.)
+pro-death penalty
+pro-life (adj.)
+Promised Land (biblical context); promised land (nonbiblical context)
+public policy (n., adj.)
+
+Qur’an (unless otherwise specified)
+
+Rand Corporation
+regionwide
+reserves, the (reservists)
+resolution (as in UN Security resolutions; uppercase only when referring to the name of a specific resolution, e.g., UN Security Council Resolution 1725)
+right, right-wing (adj.)
+rightist, rightism
+
+scripture (general); Scripture (specific)
+Secretariat (uppercase when referring to a specific administrative office)
+secretary-general (of the UN or other organizations; uppercase only when a title that directly precedes the name, e.g., Secretary-General Kofi Annan)
+September 11, 2001; 9/11
+Shi’ite (rather than Shiite)
+standby
+sub-rosa
+sub-Saharan
+Sun, the
+
+the Netherlands
+third world (but developing countries preferred)
+time frame
+titled (v.): to give a title to a publication (not entitled)
+toward
+
+UK (n., adj.)
+UN (n., adj.; no periods)
+undersecretary
+underway (adj., adv.)
+United States (n.) / US (n., adj.)
+
+war on terrorism
+website (but the Web, because this is a proper name)
+win-win situation
+world-collapse (n.)
+worldview (n.)
+
+yearlong
