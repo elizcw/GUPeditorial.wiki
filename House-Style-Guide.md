@@ -1,12 +1,14 @@
 This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the _Chicago Manual of Style_ (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein press-specific rules. For any items not covered or needing further clarification, contact your production editor.
 
-# Spelling
+# Key Points
+
+## Spelling
 The press generally defers to Merriam-Webster (M-W, 11th edition) for spelling. You will also find a short specialized word list at the back of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
 * Retain British spelling only for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force) and in quoted material. In all other instances, conform British spelling to American.
 * Italics are only used for the first occurrence of a non-English term not found in M-W. 
 
-# Organization
+## Organization
 Many of these issues will be handled by the production editor upon manuscript transmittal. They will likely be addressed to the author or volume editor in the Word document itself.
 * Ensure that the table of contents is consistent in formatting, that is, chapters are either one part (title) or two parts (title/subtitle).
 * Epigraphs open all chapters or none at all. They should not follow subheadings within the text, which can complicate the design. 
@@ -17,7 +19,7 @@ Many of these issues will be handled by the production editor upon manuscript tr
 * Contributor bios should be consistent in style, length, and inclusion of elements. Include publishers for books when possible. Do not include email addresses or other contact information.
 * Limit running heads to forty characters with spaces.
 
-# Hyphenation
+## Hyphenation
 * For compound words, close up as much as possible, especially prefixes such as counter, cyber, multi, non, post, pre, pro, and re. For more examples, see CMOS’s hyphenation table (7.89).
 * Exceptions are made for some contiguous consonants or vowels or for possible ambiguity (e.g., recover vs. re-cover).
 * Open compound modifiers that are obvious to the reader are not hyphenated (e.g., life cycle stages, social policy choices, but social-scientific evidence).
@@ -25,14 +27,14 @@ Many of these issues will be handled by the production editor upon manuscript tr
 * For a compound adjective in which one of the elements consists of two or more words, use an en dash (e.g., post–World War II era).
 * For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).
 
-# Punctuation
+## Punctuation
 * Insert serial comma (see CMOS 6.19).
 * Silently replace double spaces with single spaces after terminal punctuation.
 * No comma before Jr. and Sr.
 * Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
 * No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
 
-# Capitalization
+## Capitalization
 Because of the sheer scope of capitalization, a discussion here will be limited to the following global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly (8.1).
 * Use headline-style for titles and subheadings. See CMOS 8.159.
 * References in the text to sections of the book should be in lowercase (e.g., preface, chapter 1, appendix A, bibliography).
@@ -41,7 +43,7 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
 * The first word after a colon is capitalized if the colon is introducing two or more related sentences (see CMOS 6.63).
 
-# Style
+## Style
 * Do not use underlining to stand in for italics.
 * Italics and quotations are used sparingly and should seldom be used for emphasis or irony.
 * Italics indicate words and phrases used as words (e.g., “The word word was used . . .”). See CMOS 7.63.
@@ -114,7 +116,7 @@ COMPOSITION AND PROOFREADING
 •	Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
 •	Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
  
-TERMS
+# Preferred Spelling and Usage
 
 acknowledgment
 adviser (preferred over advisor)
@@ -279,8 +281,8 @@ toward
 UK (n., adj.)
 UN (n., adj.; no periods)
 undersecretary
-underway (adj., adv.)
-United States (n.) / US (n., adj.)
+under way (adj., adv.) / underway (n.)
+United States (n.) / US (adj.)
 
 war on terrorism
 website (but the Web, because this is a proper name)
