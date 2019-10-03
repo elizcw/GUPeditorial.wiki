@@ -1,0 +1,1 @@
+What manuscripts need to look like before they come to EDP
