@@ -1,0 +1,1 @@
+Mostly _Chicago Manual of Style_ 17th edition but also some other things
