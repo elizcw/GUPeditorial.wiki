@@ -50,71 +50,71 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
 * Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
 
-TITLES AND DEGREES
-•	Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
-•	For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
+## Titles and Degress
+* Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
+* For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
+> Françoise Meltzer, professor of comparative literature
+> but
+> Anthony Grafton, Dodge Professor of History, Princeton University
+* Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
+* Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
+* Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
 
-Françoise Meltzer, professor of comparative literature
-but
-Anthony Grafton, Dodge Professor of History, Princeton University
-•	Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
-•	Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
-•	Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
+## Quotations
+* Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations.
+* Use the three- or four-dot method for ellipses. Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
+* To indicate an omission within a quoted sentence, use three dots. For one or more sentences, use four dots. Do not use ellipses at the beginning or end of a quotation (CMOS 13.52).
+* It is okay to silently correct the capitalization of the first letter in a quotation. Other permissible changes to quotations can be found in CMOS 13.7.
 
-QUOTATIONS
-•	Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations.
-•	Use the three- or four-dot method for ellipses. Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
-•	To indicate an omission within a quoted sentence, use three dots. For one or more sentences, use four dots. Do not use ellipses at the beginning or end of a quotation (CMOS 13.52).
-•	It is okay to silently correct the capitalization of the first letter in a quotation. Other permissible changes to quotations can be found in CMOS 13.7.
-
-GENDER NEUTRAL LANGUAGE
+## Gender Neutral Language
 For elegant solutions on how to rewrite for gender neutrality, consult CMOS 5.255. See also CMOS 5.254.
 
-MILITARY
-•	Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
-•	The term marine can be capitalized contrary to CMOS if the author prefers.
-•	Following CMOS 8.112, words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army”). 
+## Milatary
+* Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
+* The term marine can be capitalized contrary to CMOS if the author prefers.
+* Following CMOS 8.112, words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army”). 
 
-SOURCE CITATIONS
-•	In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see CMOS 14.34). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
-•	Do not allow id. or supra.
-•	Do not allow endnote locators in the middle of sentences or immediately following the chapter title, chapter subtitle, or text heading. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
-•	Forthcoming should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
+## Source Citations
+CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you work with a citation manager (such as Zotero, which is free) to make the citation process a bit easier.
+* In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see CMOS 14.34). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
+* Do not allow id. or supra.
+* Do not allow endnote locators in the middle of sentences or immediately following the chapter title, chapter subtitle, or text heading. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
+* Forthcoming should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
 
-NUMBERS
-•	Spell out zero through one hundred (CMOS 9.2). Be aware of the exception to this rule (CMOS 9.7).
-•	Elide digits according to CMOS 9.61.
-•	Use an en dash with number or date ranges.
-•	Place letters in ordinals on the baseline; do not superscript them.
-•	References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See CMOS 8.180.
+## Numbers
+* Spell out zero through one hundred (CMOS 9.2). Be aware of the exception to this rule (CMOS 9.7).
+* Elide digits according to CMOS 9.61.
+* Use an en dash with number or date ranges.
+* Place letters in ordinals on the baseline; do not superscript them.
+* References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See CMOS 8.180.
 
-ABBREVIATIONS
-•	Remove abbreviations that appear only once in the text from the list of abbreviations. 
-•	Make sure a list of abbreviations is alphabetized by abbreviation.
-•	Do not use i.e. or e.g. except parenthetically or in notes.
-•	Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP).
-•	Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
-•	Although US can now be spelled out or abbreviated as a noun in the text (see CMOS 10.32), authors should be consistent and we suggest “United States” for the noun and “US for the modifier.
+## Abbreviations
+* Remove abbreviations that appear only once in the text from the list of abbreviations. 
+* Make sure a list of abbreviations is alphabetized by abbreviation.
+* Do not use i.e. or e.g. except parenthetically or in notes.
+* Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP).
+* Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
+* We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see CMOS 10.32). Whichever path authors take, they should be consistent in their decision.
 
-LANGUAGES OTHER THAN ENGLISH
-For non-English works, different punctuation and capitalization rules may apply. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
-•	For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See CMOS 11.77. If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
-•	Non-English proper nouns used in an English context should not be italicized (streets, cities, organizations, etc.). See CMOS 11.4.
-•	Capitalizations of titles and headings in non-English text should follow the norms of that language. 
-•	Punctuation of non-English text should follow the norms of that language.
-•	In non-English text, maintain accents and diacritics as they appear in that language.
-•	When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
+## Languages other than English
+* Different punctuation and capitalization rules may apply depending on the language. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
+* For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See CMOS 11.77. If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
+* Proper nouns in another language used in an English context should not be italicized (streets, cities, organizations, etc.). See CMOS 11.4.
+* Capitalizations of titles and headings in non-English text should follow the norms of that language. 
+* Punctuation of non-English text should follow the norms of that language.
+* In non-English text, maintain accents and diacritics as they appear in that language.
+* When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
-COMPOSITION AND PROOFREADING
-•	For hyphenated compounds, break at the end of the line at the hard hyphen only.
-•	Stacks: mark hyphens at the end of four or more consecutive lines.
-•	Orphans: do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
-•	Widows: a paragraph that flows to the top of a new page should have a minimum of two lines on the new page. (A beginning paragraph with one line at the bottom of a page is permissible.)
-•	Recto or verso page flow: elements in the front matter and back matter should begin on a new recto. Chapter openers in edited volumes will usually be right-hand starts, whereas single-author books have chapters starting recto or verso, as it flows.
-•	Minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages.
-•	Pages with only an illustration and no text should not contain a folio and running head.
-•	Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
-•	Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
+## Composition and Proofreading
+* For hyphenated compounds, break at the end of the line at the hard hyphen only.
+* Stacks: mark hyphens at the end of four or more consecutive lines.
+* Orphans: do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
+* Widows: a paragraph that flows to the top of a new page should have a minimum of two lines on the new page. (A beginning paragraph with one line at the bottom of a page is permissible.)
+* Recto or verso page flow: elements in the front matter and back matter should begin on a new recto. Chapter openers in edited volumes will usually be right-hand starts, whereas single-author books have chapters starting recto or verso, as it flows.
+* Minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages.
+* Pages with only an illustration and no text should not contain a folio and running head.
+* Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
+* Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
  
 # Preferred Spelling and Usage
 
