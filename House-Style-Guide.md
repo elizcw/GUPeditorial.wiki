@@ -3,23 +3,23 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 # Key Points
 
 ## Spelling
-The press generally defers to _Merriam-Webster’s Collegiate Dictionary)_ 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
+The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
 * Conform British spelling to American except for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force).
 
 ## Organization
-Many of these issues will be handled by the production editor upon manuscript transmittal. They will likely be addressed to the author or volume editor in the Word document itself.
+For the ease of readers, we strongly encourage consistency across manuscripts. Here are a few things to check within a manuscript: 
 * Ensure that the table of contents is consistent in formatting, that is, chapters are either one part (title) or two parts (title/subtitle).
 * Epigraphs open all chapters or none at all. They should not follow subheadings within the text, which can complicate the design. 
-* Note numbers attached to the attribution line of an epigraph will be moved to the notes section, to appear as an unnumbered note before note 1.
-* Opening subheadings (e.g., Introduction) will be deleted to avoid redundancy.
+* Note numbers attached to the attribution line of an epigraph should be moved to the notes section, to appear as an unnumbered note before note 1.
+* Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy.
 * Heads should follow logical progression. Do not skip levels of head, A to C, for example. 
-* Do not stack subheadings, that is, have a b-head immediately following an a-head. Text should be inserted between the subheadings. 
+* Do not stack subheadings, that is, have a B-head immediately following an A-head. Text should be inserted between the subheadings. 
 * Contributor bios should be consistent in style, length, and inclusion of elements. Include publishers for books when possible. Do not include email addresses or other contact information.
 * Limit running heads to forty characters with spaces.
 
 ## Hyphenation
-* For compound words, close up as much as possible, especially prefixes such as counter, cyber, multi, non, post, pre, pro, and re. For more examples, see CMOS’s hyphenation table (7.89).
+* For compound words, close up as much as possible, especially prefixes such as counter, cyber, multi, non, post, pre, pro, and re. For more examples, see CMOS’s [hyphenation table](https://www.chicagomanualofstyle.org/dam/cmos/tables/pdfs/table07-hyphens.pdf) (7.89).
 * Exceptions are made for some contiguous consonants or vowels or for possible ambiguity (e.g., recover vs. re-cover).
 * Open compound modifiers that are obvious to the reader are not hyphenated (e.g., life cycle stages, social policy choices, but social-scientific evidence).
 * Do not hyphenate adverbs that end in -ly (e.g., economically feasible group).
