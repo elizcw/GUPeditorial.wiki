@@ -3,10 +3,9 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 # Key Points
 
 ## Spelling
-The press generally defers to _Merriam-Webster’s Collegiate Dictionary)_ 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [specialized words](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide/specialized-words) at the end of this guide.
+The press generally defers to _Merriam-Webster’s Collegiate Dictionary)_ 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
 * Conform British spelling to American except for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force).
-* Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary (see CMOS 7.53). If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence.
 
 ## Organization
 Many of these issues will be handled by the production editor upon manuscript transmittal. They will likely be addressed to the author or volume editor in the Word document itself.
@@ -50,7 +49,7 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
 * Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
 
-## Titles and Degress
+## Titles and Degrees
 * Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
 * For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
 > Françoise Meltzer, professor of comparative literature
@@ -69,7 +68,7 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 ## Gender Neutral Language
 For elegant solutions on how to rewrite for gender neutrality, consult CMOS 5.255. See also CMOS 5.254.
 
-## Milatary
+## Military
 * Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
 * The term marine can be capitalized contrary to CMOS if the author prefers.
 * Following CMOS 8.112, words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army”). 
@@ -99,10 +98,9 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 ## Languages other than English
 * Different punctuation and capitalization rules may apply depending on the language. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
 * For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See CMOS 11.77. If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
+* Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary. If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence. See CMOS 7.53.
 * Proper nouns in another language used in an English context should not be italicized (streets, cities, organizations, etc.). See CMOS 11.4.
-* Capitalizations of titles and headings in non-English text should follow the norms of that language. 
-* Punctuation of non-English text should follow the norms of that language.
-* In non-English text, maintain accents and diacritics as they appear in that language.
+* Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
 ## Composition and Proofreading
@@ -116,7 +114,7 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
 * Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
  
-# Specialized Words
+# Preferred Spellings 
 
 acknowledgment  
 adviser (preferred over advisor)  
