@@ -50,7 +50,7 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 
 ## Titles and Degrees
 * Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
-* For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
+* For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS [8.22](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec022.html), [8.28](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec028.html), [8.30](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec030.html)). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
 > Françoise Meltzer, professor of comparative literature  
 
 but  
@@ -96,7 +96,7 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * Remove abbreviations that appear only once in the text from the list of abbreviations. 
 * Make sure a list of abbreviations is alphabetized by abbreviation.
 * Do not use i.e. or e.g. except parenthetically or in notes.
-* Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP).
+* Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP). Follow Webster's advice in this regard.
 * Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
 * We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see [CMOS 10.32](https://www.chicagomanualofstyle.org/book/ed17/part2/ch10/psec032.html)). Whichever path authors take, they should be consistent in their decision.
 
