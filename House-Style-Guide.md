@@ -1,6 +1,4 @@
-This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the _Chicago Manual of Style_ (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein press-specific rules. For any items not covered or needing further clarification, contact your production editor.
-
-# Key Points
+This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the [_Chicago Manual of Style_](https://www.chicagomanualofstyle.org/home.html) (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein press-specific rules. For any items not covered or needing further clarification, contact your production editor.
 
 ## Spelling
 The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
@@ -27,58 +25,63 @@ For the ease of readers, we strongly encourage consistency across manuscripts. H
 * For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).
 
 ## Punctuation
-* Insert serial comma (see CMOS 6.19).
+* Insert serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
 * Silently replace double spaces with single spaces after terminal punctuation.
 * No comma before Jr. and Sr.
 * Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
 * No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
 
 ## Capitalization
-Because of the sheer scope of capitalization, a discussion here will be limited to the following global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly (8.1).
-* Use headline-style for titles and subheadings. See CMOS 8.159.
+Because of the sheer scope of capitalization, a discussion here will be limited to frequent global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly ([8.1](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec001.html)).
+* Use headline-style for titles and subheadings. See [CMOS 8.159](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec159.html).
 * References in the text to sections of the book should be in lowercase (e.g., preface, chapter 1, appendix A, bibliography).
-* Modified titles or titles used in apposition are lowercase (e.g., US secretary of state John Kerry).
 * Full names of governmental bodies are capitalized but generic terms are lowercased (e.g., the State Department, but the department).
 * For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
-* The first word after a colon is capitalized if the colon is introducing two or more related sentences (see CMOS 6.63).
+* The first word after a colon is capitalized if the colon is introducing two or more related sentences (see [CMOS 6.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec063.html)).
 
 ## Style
 * Do not use underlining to stand in for italics.
-* Italics and quotations are used sparingly and should seldom be used for emphasis or irony.
-* Italics indicate words and phrases used as words (e.g., “The word word was used . . .”). See CMOS 7.63.
+* Italics and scare quotations are used sparingly and should seldom be used for emphasis or irony.
+* Italics indicate words and phrases used as words (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
 * Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
 * Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
 
 ## Titles and Degrees
 * Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
 * For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS 8.22, 8.28, 8.30). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
-> Françoise Meltzer, professor of comparative literature
-> but
-> Anthony Grafton, Dodge Professor of History, Princeton University
+> Françoise Meltzer, professor of comparative literature  
+
+but  
+
+> Anthony Grafton, Dodge Professor of History, Princeton University  
 * Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
 * Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
 * Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
 
 ## Quotations
 * Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations.
-* Use the three- or four-dot method for ellipses. Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
-* To indicate an omission within a quoted sentence, use three dots. For one or more sentences, use four dots. Do not use ellipses at the beginning or end of a quotation (CMOS 13.52).
-* It is okay to silently correct the capitalization of the first letter in a quotation. Other permissible changes to quotations can be found in CMOS 13.7.
+* Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
+* To indicate an omission within a sentence, use three dots. If the omission creates a complete sentence, use a period followed by three dots to total four dots. Below is CMOS's example, excerpted from [13.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec053.html):
+> The spirit of our American radicalism is destructive and aimless. . . . On the other side, the conservative party . . . is timid, and merely defensive of property. . . . It does not build, nor write, nor cherish the arts, nor foster religion, nor establish schools.
+* Do not use ellipses at the beginning or end of a quotation ([CMOS 13.52](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec052.html)).
+* It is OK to silently correct the capitalization of the first letter in a quotation without using brackets. Other permissible changes to quotations can be found in [CMOS 13.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec007.html).
 
-## Gender Neutral Language
-For elegant solutions on how to rewrite for gender neutrality, consult CMOS 5.255. See also CMOS 5.254.
+## Gender-Neutral Language
+For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
+
 
 ## Military
 * Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
 * The term marine can be capitalized contrary to CMOS if the author prefers.
-* Following CMOS 8.112, words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army”). 
+* Following [CMOS 8.112](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec112.html), words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army” but "the army"). 
 
 ## Source Citations
-CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you work with a citation manager (such as Zotero, which is free) to make the citation process a bit easier.
-* In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see CMOS 14.34). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
-* Do not allow id. or supra.
-* Do not allow endnote locators in the middle of sentences or immediately following the chapter title, chapter subtitle, or text heading. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
-* Forthcoming should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
+CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
+* In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
+* Do not use id. or supra.
+* Place endnote locators at the end of sentences. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
+* Never place endnote locators after the chapter title, chapter subtitle, or text heading. 
+* "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
 
 ## Numbers
 * Spell out zero through one hundred (CMOS 9.2). Be aware of the exception to this rule (CMOS 9.7).
@@ -233,7 +236,7 @@ must read
 nation-building  
 nation-state  
   
-okay (not OK)  
+OK 
 online  
 op-ed (n., adj.)  
 out of area (hyphenated only when used as an adj.)  
