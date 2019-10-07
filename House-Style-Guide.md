@@ -1,4 +1,6 @@
-This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the [_Chicago Manual of Style_](https://www.chicagomanualofstyle.org/home.html) (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein press-specific rules. For any items not covered or needing further clarification, contact your production editor.
+This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the [_Chicago Manual of Style_](https://www.chicagomanualofstyle.org/home.html) (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein GUP-specific rules. For any items not covered or needing further clarification, contact your production editor.
+
+***
 
 ## Spelling
 The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
@@ -84,11 +86,11 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
 
 ## Numbers
-* Spell out zero through one hundred (CMOS 9.2). Be aware of the exception to this rule (CMOS 9.7).
-* Elide digits according to CMOS 9.61.
+* Spell out zero through one hundred ([CMOS 9.2](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec002.html)). Be aware of the exception to this rule ([CMOS 9.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec007.html)).
+* Elide digits according to [CMOS 9.61](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec061.html).
 * Use an en dash with number or date ranges.
 * Place letters in ordinals on the baseline; do not superscript them.
-* References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See CMOS 8.180.
+* References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See [CMOS 8.180](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec180.html).
 
 ## Abbreviations
 * Remove abbreviations that appear only once in the text from the list of abbreviations. 
@@ -96,13 +98,13 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * Do not use i.e. or e.g. except parenthetically or in notes.
 * Common abbreviations do not need to be spelled out (e.g., AIDS, IQ, ID, VIP).
 * Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
-* We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see CMOS 10.32). Whichever path authors take, they should be consistent in their decision.
+* We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see [CMOS 10.32](https://www.chicagomanualofstyle.org/book/ed17/part2/ch10/psec032.html)). Whichever path authors take, they should be consistent in their decision.
 
 ## Languages other than English
 * Different punctuation and capitalization rules may apply depending on the language. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
-* For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See CMOS 11.77. If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
-* Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary. If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence. See CMOS 7.53.
-* Proper nouns in another language used in an English context should not be italicized (streets, cities, organizations, etc.). See CMOS 11.4.
+* For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See [CMOS 11.77](https://www.chicagomanualofstyle.org/book/ed17/part2/ch11/psec007.html). If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
+* Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary. If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence. See [CMOS 7.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec053.html).
+* Proper nouns in another language used in an English context should not be italicized (streets, cities, organizations, etc.). See [CMOS 11.4](https://www.chicagomanualofstyle.org/book/ed17/part2/ch11/psec004.html).
 * Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
