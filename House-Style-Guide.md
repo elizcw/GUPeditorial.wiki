@@ -118,176 +118,176 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
  
 # Preferred Spelling and Usage
 
-acknowledgment
-adviser (preferred over advisor)
-African American (n., adj.)
-Alliance (when referring to NATO)
-al-Qaeda (or follow style as set forth by authors); Al-Qaeda (when it begins a sentence)
-appendixes (not appendices)
-Army, the (US); but armies, armed forces, a nation and its army
-
-Ba’ath
-Ba’athist
-best seller (n.) / best-selling (adj.)
-Black Power movement
-buildup (n.)
-burden-sharing (n., adj.)
-
-capacity-building (n., adj.)
-capital; Capitol (building)
-cease-fire (n., adj.)
-cellphone
-Central Command (not preceded by the; but the US Central Command)
-Charter (when referring to the UN Charter)
-church (general)
-Church (specific with Catholic, Polish, Spanish, etc.)
-Church-state relationships
-Coalition, the (referring to the United States and its allies in the Iraq war)
-cold war (in the generic sense)
-Cold War, the (referring to the conflict between the United States and Russia)
-commander in chief
-comprising (means embracing, so the whole comprises the parts)
-conflict prevention (n., adj.)
-conflict resolution (n., adj.) 
-Congress; congressional
-conscientization
-Constitution (US); constitutional
-cost-benefit calculations
-coprofessionals (closed)
-
-data (sing.)
-database
-DC, as in Washington, DC (no periods)
-decadelong
-decision-maker (n.)
-decision-making (n., adj.)
-
-Earth, the (for scientific references)
-Eastern Europe (post–World War II region)
-ebook
-editor in chief
-email
-euro (rather than Euro)
-executive branch, the
-exodus (general, “an exodus”)
-Exodus (specific to biblical, “Exodus motif”)
-
-firsthand
-flare-up (n.)
-follow-on
-foreign policy maker
-foreword
-forgo (in the sense of forfeit, rather than forego)
-Freedom Riders
-Freedom Summer
-front line (n.) / front-line (adj.)
-full-scale
-
-General Clark; Gen. Richard Clark
-Gentile
-Georgetown University Press; the press
-global South
-Goldwater-Nichols process (hyphenated; an en dash is not used here)
-Greater Middle East
-guarantors
-Gulf War
-
-half dozen (rather than half-dozen)
-Hamas (rather than HAMAS)
-health care (n., adj.)
-Hezbollah
-
-imaginary, imaginaries (n., the set of values, institutions, laws, and symbols common to a particular social group and the corresponding society)
-in-country
-industrial countries (rather than industrialized countries, except where the process of industrialization is being discussed)
-Industrial Revolution, the
-information age, the 
-Internet interstate
-intrastate 
-Iraqi army, the (lowercase because this is not its proper name)
-Iron Curtain
-
-jihad
-judgment
-
-Kyoto Protocol, the (full name is the Kyoto Protocol to the United Nations Framework Convention on Climate Change)
-
-large-scale
-leadership (sing.)
-left, left-wing (adj.)
-leftist, leftism
-life and death
-long-standing
-long-term (adj.)
-longtime
-
-marine (GUP preferred spelling)
-mass (general); Mass (religious service)
-matériel
-member country (countries)
-member nation(s)
-member state(s)
-metaethical
-metatheoretical
-mind-set
-must read
-
-nation-building
-nation-state
-
-okay (not OK)
-online
-op-ed (n., adj.)
-out of area (hyphenated only when used as an adj.)
-
-peace building (n., adj.)
-peacekeeping (n., adj.)
-peacemaking (n., adj.)
-peace operations
-policymaker; foreign policy maker
-policymaking (n.)
-policymaking event (adj.)
-pro-choice (adj.)
-pro-death penalty
-pro-life (adj.)
-Promised Land (biblical context); promised land (nonbiblical context)
-public policy (n., adj.)
-
-Qur’an (unless otherwise specified)
-
-Rand Corporation
-regionwide
-reserves, the (reservists)
-resolution (as in UN Security resolutions; uppercase only when referring to the name of a specific resolution, e.g., UN Security Council Resolution 1725)
-right, right-wing (adj.)
-rightist, rightism
-
-scripture (general); Scripture (specific)
-Secretariat (uppercase when referring to a specific administrative office)
-secretary-general (of the UN or other organizations; uppercase only when a title that directly precedes the name, e.g., Secretary-General Kofi Annan)
-September 11, 2001; 9/11
-Shi’ite (rather than Shiite)
-standby
-sub-rosa
-sub-Saharan
-Sun, the
-
-the Netherlands
-third world (but developing countries preferred)
-time frame
-titled (v.): to give a title to a publication (not entitled)
-toward
-
-UK (n., adj.)
-UN (n., adj.; no periods)
-undersecretary
-under way (adj., adv.) / underway (n.)
-United States (n.) / US (adj.)
-
-war on terrorism
-website (but the Web, because this is a proper name)
-win-win situation
-world-collapse (n.)
-worldview (n.)
-
-yearlong
+acknowledgment  
+adviser (preferred over advisor)  
+African American (n., adj.)  
+Alliance (when referring to NATO)  
+al-Qaeda (or follow style as set forth by authors); Al-Qaeda (when it begins a sentence)  
+appendixes (not appendices)  
+Army, the (US); but armies, armed forces, a nation and its army  
+  
+Ba’ath  
+Ba’athist  
+best seller (n.) / best-selling (adj.)  
+Black Power movement  
+buildup (n.)  
+burden-sharing (n., adj.)  
+  
+capacity-building (n., adj.)  
+capital; Capitol (building)  
+cease-fire (n., adj.)  
+cellphone  
+Central Command (not preceded by the; but the US Central Command)  
+Charter (when referring to the UN Charter)  
+church (general)  
+Church (specific with Catholic, Polish, Spanish, etc.)  
+Church-state relationships  
+Coalition, the (referring to the United States and its allies in the Iraq war)  
+cold war (in the generic sense)  
+Cold War, the (referring to the conflict between the United States and Russia)  
+commander in chief  
+comprising (means embracing, so the whole comprises the parts)  
+conflict prevention (n., adj.)  
+conflict resolution (n., adj.)   
+Congress; congressional  
+conscientization  
+Constitution (US); constitutional  
+cost-benefit calculations  
+coprofessionals (closed)  
+  
+data (sing.)  
+database  
+DC, as in Washington, DC (no periods)  
+decadelong  
+decision-maker (n.)  
+decision-making (n., adj.)  
+  
+Earth, the (for scientific references)  
+Eastern Europe (post–World War II region)  
+ebook  
+editor in chief  
+email  
+euro (rather than Euro)  
+executive branch, the  
+exodus (general, “an exodus”)  
+Exodus (specific to biblical, “Exodus motif”)  
+  
+firsthand  
+flare-up (n.)  
+follow-on  
+foreign policy maker  
+foreword  
+forgo (in the sense of forfeit, rather than forego)  
+Freedom Riders  
+Freedom Summer  
+front line (n.) / front-line (adj.)  
+full-scale  
+  
+General Clark; Gen. Richard Clark  
+Gentile  
+Georgetown University Press; the press  
+global South  
+Goldwater-Nichols process (hyphenated; an en dash is not used here)  
+Greater Middle East  
+guarantors  
+Gulf War  
+  
+half dozen (rather than half-dozen)  
+Hamas (rather than HAMAS)  
+health care (n., adj.)  
+Hezbollah  
+  
+imaginary, imaginaries (n., the set of values, institutions, laws, and symbols common to a particular social group and the corresponding society)  
+in-country  
+industrial countries (rather than industrialized countries, except where the process of industrialization is being discussed)  
+Industrial Revolution, the  
+information age, the   
+Internet interstate  
+intrastate   
+Iraqi army, the (lowercase because this is not its proper name)  
+Iron Curtain  
+  
+jihad  
+judgment  
+  
+Kyoto Protocol, the (full name is the Kyoto Protocol to the United Nations Framework Convention on Climate Change)  
+  
+large-scale  
+leadership (sing.)  
+left, left-wing (adj.)  
+leftist, leftism  
+life and death  
+long-standing  
+long-term (adj.)  
+longtime  
+  
+marine (GUP preferred spelling)  
+mass (general); Mass (religious service)  
+matériel  
+member country (countries)  
+member nation(s)  
+member state(s)  
+metaethical  
+metatheoretical  
+mind-set  
+must read  
+  
+nation-building  
+nation-state  
+  
+okay (not OK)  
+online  
+op-ed (n., adj.)  
+out of area (hyphenated only when used as an adj.)  
+  
+peace building (n., adj.)  
+peacekeeping (n., adj.)  
+peacemaking (n., adj.)  
+peace operations  
+policymaker; foreign policy maker  
+policymaking (n.)  
+policymaking event (adj.)  
+pro-choice (adj.)  
+pro-death penalty  
+pro-life (adj.)  
+Promised Land (biblical context); promised land (nonbiblical context)  
+public policy (n., adj.)  
+  
+Qur’an (unless otherwise specified)  
+  
+Rand Corporation  
+regionwide  
+reserves, the (reservists)  
+resolution (as in UN Security resolutions; uppercase only when referring to the name of a specific resolution, e.g., UN Security Council Resolution 1725)  
+right, right-wing (adj.)  
+rightist, rightism  
+  
+scripture (general); Scripture (specific)  
+Secretariat (uppercase when referring to a specific administrative office)  
+secretary-general (of the UN or other organizations; uppercase only when a title that directly precedes the name, e.g., Secretary-General Kofi Annan)  
+September 11, 2001; 9/11  
+Shi’ite (rather than Shiite)  
+standby  
+sub-rosa  
+sub-Saharan  
+Sun, the  
+  
+the Netherlands  
+third world (but developing countries preferred)  
+time frame  
+titled (v.): to give a title to a publication (not entitled)  
+toward  
+  
+UK (n., adj.)  
+UN (n., adj.; no periods)  
+undersecretary  
+under way (adj., adv.) / underway (n.)  
+United States (n.) / US (adj.)  
+  
+war on terrorism  
+website (but the Web, because this is a proper name)  
+win-win situation  
+world-collapse (n.)  
+worldview (n.)  
+  
+yearlong    
