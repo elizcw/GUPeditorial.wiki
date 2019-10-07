@@ -74,14 +74,14 @@ For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.2
 
 ## Military
 * Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
-* The term marine can be capitalized contrary to CMOS if the author prefers.
+* The term marine can be capitalized, contrary to CMOS, if the author prefers.
 * Following [CMOS 8.112](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec112.html), words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army” but "the army"). 
 
 ## Source Citations
 CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
-* In a departure from previous house style using the term ibid. for just cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author last name and page number, if it applies.
+* In a departure from previous house style using the term ibid. for just-cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies.
 * Do not use id. or supra.
-* Place endnote locators at the end of sentences. Move locators as appropriate and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
+* Place endnote locators at the end of sentences. Move locators as appropriate, and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
 * Never place endnote locators after the chapter title, chapter subtitle, or text heading. 
 * "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
 
