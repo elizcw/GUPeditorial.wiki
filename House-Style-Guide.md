@@ -3,10 +3,10 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 # Key Points
 
 ## Spelling
-The press generally defers to Merriam-Webster (M-W, 11th edition) for spelling. You will also find a short specialized word list at the back of this guide.
+The press generally defers to _Merriam-Webster’s Collegiate Dictionary)_ 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [specialized words](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide/specialized-words) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
-* Retain British spelling only for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force) and in quoted material. In all other instances, conform British spelling to American.
-* Italics are only used for the first occurrence of a non-English term not found in M-W. 
+* Conform British spelling to American except for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force).
+* Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary (see CMOS 7.53). If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence.
 
 ## Organization
 Many of these issues will be handled by the production editor upon manuscript transmittal. They will likely be addressed to the author or volume editor in the Word document itself.
@@ -116,7 +116,7 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
 * Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
  
-# Preferred Spelling and Usage
+# Specialized Words
 
 acknowledgment  
 adviser (preferred over advisor)  
