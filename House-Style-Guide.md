@@ -42,7 +42,8 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
 * The first word after a colon is capitalized if the colon is introducing two or more related sentences (see [CMOS 6.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec063.html)).
 
-## Style
+## Font and Type
+* Manuscripts should be set entirely in 12 pt Times New Roman font and be double spaced, including notes.
 * Do not use underlining to stand in for italics.
 * Italics and scare quotations are used sparingly and should seldom be used for emphasis or irony.
 * Italics indicate words and phrases used as words (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
