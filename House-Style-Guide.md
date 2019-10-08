@@ -2,6 +2,14 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 
 ***
 
+## Font and Type
+* Manuscripts should be set entirely in 12 pt Times New Roman font and be double spaced, including notes.
+* Do not use underlining to stand in for italics.
+* Italics and scare quotations are used sparingly and should seldom be used for emphasis or irony.
+* Italics indicate words and phrases used as words (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
+* Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
+* Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
+
 ## Spelling
 The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
@@ -18,15 +26,6 @@ For the ease of readers, we strongly encourage consistency across manuscripts. H
 * Contributor bios should be consistent in style, length, and inclusion of elements. Include publishers for books when possible. Do not include email addresses or other contact information.
 * Limit running heads to forty characters with spaces.
 
-## Hyphenation
-* For compound words, close up as much as possible, especially prefixes such as counter, cyber, multi, non, post, pre, pro, and re. For more examples, see CMOS’s [hyphenation table](https://www.chicagomanualofstyle.org/dam/cmos/tables/pdfs/table07-hyphens.pdf) (7.89).
-* Exceptions are made for some contiguous consonants or vowels or for possible ambiguity (e.g., recover vs. re-cover).
-* Open compound modifiers that are obvious to the reader are not hyphenated (e.g., life cycle stages, social policy choices, but social-scientific evidence).
-* Do not hyphenate adverbs that end in -ly (e.g., economically feasible group).
-* For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).  
-* For a compound modifier in which one of the elements consists of two or more words, use an en dash (e.g., post–World War II era).
-* Per [CMOS](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/HyphensEnDashesEmDashes/faq0016.html) (and unlike APA), use a hyphen to indicate relationships (e.g., church-state dynamics, US-British relations).
-
 ## Punctuation
 * Insert serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
 * Silently replace double spaces with single spaces after terminal punctuation.
@@ -41,14 +40,6 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * Full names of governmental bodies are capitalized but generic terms are lowercased (e.g., the State Department, but the department).
 * For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
 * The first word after a colon is capitalized if the colon is introducing two or more related sentences (see [CMOS 6.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec063.html)).
-
-## Font and Type
-* Manuscripts should be set entirely in 12 pt Times New Roman font and be double spaced, including notes.
-* Do not use underlining to stand in for italics.
-* Italics and scare quotations are used sparingly and should seldom be used for emphasis or irony.
-* Italics indicate words and phrases used as words (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
-* Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
-* Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
 
 ## Titles and Degrees
 * Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
