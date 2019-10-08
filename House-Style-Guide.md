@@ -10,6 +10,13 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 * Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
 * Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
 
+## Punctuation
+* Insert serial comma (see CMOS 6.19).
+* Silently replace double spaces with single spaces after terminal punctuation.
+* No comma before Jr. and Sr.
+* Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
+* No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
+
 ## Spelling
 The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
