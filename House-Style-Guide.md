@@ -23,8 +23,9 @@ For the ease of readers, we strongly encourage consistency across manuscripts. H
 * Exceptions are made for some contiguous consonants or vowels or for possible ambiguity (e.g., recover vs. re-cover).
 * Open compound modifiers that are obvious to the reader are not hyphenated (e.g., life cycle stages, social policy choices, but social-scientific evidence).
 * Do not hyphenate adverbs that end in -ly (e.g., economically feasible group).
-* For a compound adjective in which one of the elements consists of two or more words, use an en dash (e.g., post–World War II era).
-* For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).
+* For a compound modifier that precedes a noun, the term is usually hyphenated; if it follows the noun, it is not hyphenated (e.g., faith-based agencies but agencies that are faith based).  
+* For a compound modifier in which one of the elements consists of two or more words, use an en dash (e.g., post–World War II era).
+* Per [CMOS](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/HyphensEnDashesEmDashes/faq0016.html) (and unlike APA), use a hyphen to indicate relationships (e.g., church-state dynamics, US-British relations).
 
 ## Punctuation
 * Insert serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
