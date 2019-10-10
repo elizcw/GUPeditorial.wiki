@@ -2,43 +2,51 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 
 ***
 
-## Font and Type
-* Manuscripts should be set entirely in 12 pt Times New Roman font and be double spaced, including notes.
-* Do not use underlining to stand in for italics.
-* Italics and scare quotations are used sparingly and should seldom be used for emphasis or irony.
-* Italics indicate words and phrases used as words (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
-* Quotation marks are not needed to set off a term followed by the phrases so-called and known as.
-* Boldface is discouraged (with the exception of language textbooks in which multiple styles are often required).
+# Manuscript Formatting
 
-## Punctuation
-* Insert serial comma (see CMOS 6.19).
-* Silently replace double spaces with single spaces after terminal punctuation.
-* No comma before Jr. and Sr.
-* Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
-* No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
+These guidelines are for final manuscripts, ready for publication. They cover important issues that should be addressed before the book is transmitted to editorial, design, and production (EDP).
+
+## Paragraph and Font Settings
+
+The entire manuscript should be double-spaced including notes, block quotes, and references. Use size 12, Times New Roman font and avoid special formatting. All text should be flush left (like this page) and not “justified” to the right margin. Block quotations should be indented by a one-inch on the left only. There should not be running heads in the manuscript and the pages should be numbered sequentially.
+
+## Italics, Boldfacing, and Underlining
+
+Apart from references, where italics should be used according to CMOS, these character types should be used sparingly (_italics_ ), almost never (**boldface**), or not at all (underlining), with the exception of language textbooks in which multiple styles are often required. You may rarely use italics for emphasis, but this can become confusing or annoying for readers. Another use of italics is to indicate that you are discussing a word as a word (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
+
+## Consistency
+
+For the ease of readers, we strongly encourage consistency across manuscripts. Below are a few areas to crosscheck organization:
+* If you have a subtitle for one chapter, please have a subtitle for all chapters. 
+* If you use an opening epigraph in one chapter, please use an opening epigraph in all chapters. 
+* Contributor bios should be uniform in style, length, and inclusion of elements. Do not include email addresses or other contact information.
+ 
+
+### Subheadings
+
+Many works require only one level of subhead throughout the text. Where more than one level is used, they are referred to as A-level, B-level, and C-level (we discourage going further except in the case of language textbooks). If you choose to use subheads, you'll need to designate levels using the tags `<A>`, `<B>`, `<C>` instead of bold, italics, and so forth. Subheads should follow logical progression, so do not skip levels (e.g., from A to C). Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy. In general, subheads should not include sub-subheads (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) And do not stack subheadings, that is, have a B-level immediately following an A-level. Text should be inserted between the subheadings. For more on subhead levels and placement, see [CMOS 1.56](https://www.chicagomanualofstyle.org/book/ed17/part1/ch01/psec056.html).
+
+
+# Grammar, Usage, and Punctuation
 
 ## Spelling
+
 The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th ed, which is continually updated at https://www.merriam-webster.com/. Additionally, you'll find a short list of [preferred spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#frequently-preferred-spellings) at the end of this guide.
 * When determining the spelling of a word, use the first form in the entry (even when there are equal variants).
 * Conform British spelling to American except for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force).
 
-## Organization
-For the ease of readers, we strongly encourage consistency across manuscripts. Here are a few things to check within a manuscript: 
-* Ensure that the table of contents is consistent in formatting, that is, chapters are either one part (title) or two parts (title/subtitle).
-* Epigraphs open all chapters or none at all. They should not follow subheadings within the text, which can complicate the design. 
-* Note numbers attached to the attribution line of an epigraph should be moved to the notes section, to appear as an unnumbered note before note 1.
-* Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy.
-* Heads should follow logical progression. Do not skip levels of head, A to C, for example. 
-* Do not stack subheadings, that is, have a B-head immediately following an A-head. Text should be inserted between the subheadings. 
-* Contributor bios should be consistent in style, length, and inclusion of elements. Include publishers for books when possible. Do not include email addresses or other contact information.
-* Limit running heads to forty characters with spaces.
-
 ## Punctuation
-* Insert serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
-* Silently replace double spaces with single spaces after terminal punctuation.
-* No comma before Jr. and Sr.
+
+* For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). 
+* Use the serial comma (see [CMOS 6.19] https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
+* Ellipses should be indicated by spaces and periods(" . . . ") rather than autoformatted ("…").
+* Do not use quotation marks to set off terms followed by phrases so-called and known as.
+* Scare quotes should only be used if absolutely necessary (see [CMOS 7.57](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec057.html))
+* Only use a single space after terminal punctuation.
+* Do not use commas before Jr. and Sr.
 * Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
-* No periods with honorifics: PhD, SJ, CSC, OFM, and so on.
+* There should be no periods with degrees or honorifics: PhD, SJ, CSC, OFM, and so on.
+
 
 ## Capitalization
 Because of the sheer scope of capitalization, a discussion here will be limited to frequent global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly ([8.1](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec001.html)).
@@ -61,12 +69,12 @@ but
 * Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
 
 ## Quotations
-* Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations.
-* Ellipses should be indicated by spaces and periods, like this “ . . . ” For an aesthetic design, avoid autoformatting, like this “…” 
-* To indicate an omission within a sentence, use three dots. If the omission creates a complete sentence, use a period followed by three dots to total four dots. Below is CMOS's example, excerpted from [13.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec053.html):
+* Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations. 
+* To indicate an omission within a sentence, use an ellipsis (i.e., three dots). If the omission creates a complete sentence, use a period followed by an ellipsis to total four dots. Below is CMOS's example, excerpted from [13.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec053.html):
 > The spirit of our American radicalism is destructive and aimless. . . . On the other side, the conservative party . . . is timid, and merely defensive of property. . . . It does not build, nor write, nor cherish the arts, nor foster religion, nor establish schools.
 * Do not use ellipses at the beginning or end of a quotation ([CMOS 13.52](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec052.html)).
 * It is OK to silently correct the capitalization of the first letter in a quotation without using brackets. Other permissible changes to quotations can be found in [CMOS 13.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec007.html).
+* Note numbers attached to the attribution line of an epigraph should be moved to the notes section, to appear as an unnumbered note before note 1.
 
 ## Gender-Neutral Language
 For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
