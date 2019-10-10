@@ -32,16 +32,15 @@ The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th 
 * Conform British spelling to American except for official foreign names and titles (e.g., Australian Defence Force, not Australian Defense Force).
 
 ## Punctuation
-
-* For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). 
-* Use the serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
-* Ellipses should be indicated by spaces and periods (" . . . ") rather than autoformatted ("…").
-* Do not use quotation marks to set off terms followed by phrases so-called and known as.
-* Scare quotes should only be used if absolutely necessary (see [CMOS 7.57](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec057.html))
 * Only use a single space after terminal punctuation.
-* Do not use commas before Jr. and Sr.
+* For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). 
+* Scare quotes should only be used if absolutely necessary and never multiple times for the same phrase (see [CMOS 7.57](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec057.html))
+* Do not use quotation marks to set off terms followed by phrases so-called and known as.
+* Use the serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
 * Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
-* There should be no periods with degrees or honorifics: PhD, SJ, CSC, OFM, and so on.
+* Ellipses should be indicated by spaces and periods (" . . . ") rather than autoformatted ("…").
+* Do not use commas before Jr. and Sr.
+* Do not use periods with degrees or honorifics: PhD, SJ, CSC, OFM, and so on.
 
 ## Quotations
 * Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations. 
@@ -300,3 +299,12 @@ world-collapse (n.)
 worldview (n.)  
   
 yearlong    
+
+
+***
+
+# References
+
+_The Chicago Manual of Style_. 2017. Seventeenth edition. Chicago: The University of Chicago Press.
+
+Garner, Bryan A. 2016. _The Chicago Guide to Grammar, Usage, and Punctuation_. Chicago Guides to Writing, Editing, and Publishing. Chicago: The University of Chicago Press.
