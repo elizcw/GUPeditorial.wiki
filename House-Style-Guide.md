@@ -43,6 +43,13 @@ The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th 
 * Do not use commas after short introductory phrases (e.g., “In 1918 an armistice was reached.”). 
 * There should be no periods with degrees or honorifics: PhD, SJ, CSC, OFM, and so on.
 
+## Quotations
+* Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations. 
+* To indicate an omission within a sentence, use an ellipsis (i.e., three dots). If the omission creates a complete sentence, use a period followed by an ellipsis to total four dots. Below is CMOS's example, excerpted from [13.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec053.html):
+> The spirit of our American radicalism is destructive and aimless. . . . On the other side, the conservative party . . . is timid, and merely defensive of property. . . . It does not build, nor write, nor cherish the arts, nor foster religion, nor establish schools.
+* Do not use ellipses at the beginning or end of a quotation ([CMOS 13.52](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec052.html)).
+* It is OK to silently correct the capitalization of the first letter in a quotation without using brackets. Other permissible changes to quotations can be found in [CMOS 13.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec007.html).
+* Note numbers attached to the attribution line of an epigraph should be moved to the notes section, to appear as an unnumbered note before note 1.
 
 ## Capitalization
 Because of the sheer scope of capitalization, a discussion here will be limited to frequent global issues. For the finer points, see chapter 8 in CMOS. Note that GUP follows CMOS’s preference for the “down” style in which caps are used sparingly ([8.1](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec001.html)).
@@ -52,34 +59,6 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 * For government operations, only the initial letters should be capitalized (e.g., Operation Desert Storm).
 * The first word after a colon is capitalized if the colon is introducing two or more related sentences (see [CMOS 6.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec063.html)).
 
-## Titles and Degrees
-* Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
-* For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS [8.22](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec022.html), [8.28](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec028.html), [8.30](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec030.html)). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
-> Françoise Meltzer, professor of comparative literature  
-
-but  
-
-> Anthony Grafton, Dodge Professor of History, Princeton University  
-* Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
-* Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
-* Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
-
-## Quotations
-* Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations. 
-* To indicate an omission within a sentence, use an ellipsis (i.e., three dots). If the omission creates a complete sentence, use a period followed by an ellipsis to total four dots. Below is CMOS's example, excerpted from [13.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec053.html):
-> The spirit of our American radicalism is destructive and aimless. . . . On the other side, the conservative party . . . is timid, and merely defensive of property. . . . It does not build, nor write, nor cherish the arts, nor foster religion, nor establish schools.
-* Do not use ellipses at the beginning or end of a quotation ([CMOS 13.52](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec052.html)).
-* It is OK to silently correct the capitalization of the first letter in a quotation without using brackets. Other permissible changes to quotations can be found in [CMOS 13.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch13/psec007.html).
-* Note numbers attached to the attribution line of an epigraph should be moved to the notes section, to appear as an unnumbered note before note 1.
-
-## Gender-Neutral Language
-For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
-
-
-## Military
-* Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
-* The term marine can be capitalized, contrary to CMOS, if the author prefers.
-* Following [CMOS 8.112](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec112.html), words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army” but "the army"). 
 
 ## Numbers
 
@@ -98,6 +77,22 @@ For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.2
 * Spell out state names in text. In citations and in the index, use the two-letter state abbreviation with no punctuation.
 * We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see [CMOS 10.32](https://www.chicagomanualofstyle.org/book/ed17/part2/ch10/psec032.html)). Whichever path authors take, they should be consistent in their decision.
 
+## Titles and Degrees
+* Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
+* For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS [8.22](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec022.html), [8.28](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec028.html), [8.30](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec030.html)). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
+> Françoise Meltzer, professor of comparative literature  
+
+but  
+
+> Anthony Grafton, Dodge Professor of History, Princeton University  
+* Academic degrees, religious affiliations, and honorifics will not be allowed to appear on the title page, which is the page of record, or running heads. No exceptions. 
+* Academic degrees, religious affiliations, and honorifics are generally not allowed on chapter opener pages, in the TOC, or in the contributor bios. Exceptions can be made on a case-by-case basis.
+* Academic, religious, and medical titles are permissible on the cover at the discretion of the marketing department. This decision will be made upon transmittal. These affiliations can appear in author byline in the catalog, which should be considered the same as the book cover.
+## Military
+* Rank abbreviated before first and last name but spelled out before last name only (e.g., Gen. Douglas MacArthur, General MacArthur).
+* The term marine can be capitalized, contrary to CMOS, if the author prefers.
+* Following [CMOS 8.112](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec112.html), words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army” but "the army"). 
+
 ## Languages other than English
 
 * Different punctuation and capitalization rules may apply depending on the language. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
@@ -106,6 +101,9 @@ For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.2
 * Proper nouns in another language used in an English context should not be italicized (streets, cities, organizations, etc.). See [CMOS 11.4](https://www.chicagomanualofstyle.org/book/ed17/part2/ch11/psec004.html).
 * Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
+
+## Bias-free and Gender-Neutral Language
+As Garner (2016, 324) notes, avoiding bias in writing is about "maintaining credibility with a wide readership." Biased language distracts many readers and makes them less likely to accept the work as reliable. Therefore we ask that submissions avoid stereotypes or slighting allusions and use gender-neutral language in reference to unspecified or generic persons. For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
 
 # Source Citations
 CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
