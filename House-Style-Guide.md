@@ -14,18 +14,16 @@ The entire manuscript should be double-spaced including notes, block quotes, and
 
 Apart from references, where italics should be used according to CMOS, these character types should be used sparingly (_italics_ ), almost never (**boldface**), or not at all (underlining), with the exception of language textbooks in which multiple styles are often required. You may rarely use italics for emphasis, but this can become confusing or annoying for readers. Another use of italics is to indicate that you are discussing a word as a word (e.g., “The word _word_ was used . . .”). See [CMOS 7.63](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec063.html).
 
+## Subheadings
+
+Many works require only one level of subhead throughout the text. Where more than one level is used, they are referred to as A-level, B-level, and C-level (we discourage going further except in the case of language textbooks). If you choose to use subheads, you'll need to designate levels using the tags `<A>`, `<B>`, `<C>` instead of bold, italics, and so forth. Subheads should follow logical progression, so do not skip levels (e.g., from A to C). Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy. In general, subheads should not include sub-subheads (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) And do not stack subheadings, that is, have a B-level immediately following an A-level. Text should be inserted between the subheadings. For more on subhead levels and placement, see [CMOS 1.56](https://www.chicagomanualofstyle.org/book/ed17/part1/ch01/psec056.html).
+
 ## Consistency
 
 For the ease of readers, we strongly encourage consistency across manuscripts. Below are a few areas to crosscheck organization:
 * If you have a subtitle for one chapter, please have a subtitle for all chapters. 
 * If you use an opening epigraph in one chapter, please use an opening epigraph in all chapters. 
 * Contributor bios should be uniform in style, length, and inclusion of elements. Do not include email addresses or other contact information.
- 
-
-### Subheadings
-
-Many works require only one level of subhead throughout the text. Where more than one level is used, they are referred to as A-level, B-level, and C-level (we discourage going further except in the case of language textbooks). If you choose to use subheads, you'll need to designate levels using the tags `<A>`, `<B>`, `<C>` instead of bold, italics, and so forth. Subheads should follow logical progression, so do not skip levels (e.g., from A to C). Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy. In general, subheads should not include sub-subheads (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) And do not stack subheadings, that is, have a B-level immediately following an A-level. Text should be inserted between the subheadings. For more on subhead levels and placement, see [CMOS 1.56](https://www.chicagomanualofstyle.org/book/ed17/part1/ch01/psec056.html).
-
 
 # Grammar, Usage, and Punctuation
 
@@ -38,8 +36,8 @@ The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th 
 ## Punctuation
 
 * For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). 
-* Use the serial comma (see [CMOS 6.19] https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
-* Ellipses should be indicated by spaces and periods(" . . . ") rather than autoformatted ("…").
+* Use the serial comma (see [CMOS 6.19](https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/psec019.html)).
+* Ellipses should be indicated by spaces and periods (" . . . ") rather than autoformatted ("…").
 * Do not use quotation marks to set off terms followed by phrases so-called and known as.
 * Scare quotes should only be used if absolutely necessary (see [CMOS 7.57](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec057.html))
 * Only use a single space after terminal punctuation.
