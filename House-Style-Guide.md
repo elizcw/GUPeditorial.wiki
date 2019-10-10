@@ -105,24 +105,23 @@ but
 As Garner (2016, 324) notes, avoiding bias in writing is about "maintaining credibility with a wide readership." Biased language distracts many readers and makes them less likely to accept the work as reliable. Therefore we ask that submissions avoid stereotypes or slighting allusions and use gender-neutral language in reference to unspecified or generic persons. For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
 
 # Source Citations
-CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
-* In a departure from previous house style using the term ibid. for just-cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies.
-* Do not use id. or supra.
-* Place endnote locators at the end of sentences. Move locators as appropriate, and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
-* Never place endnote locators after the chapter title, chapter subtitle, or text heading. 
-* "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
+CMOS provides two different ways to cite sources: the notes and bibliography system and the author-date system. GUP only accepts these two systems. CMOS is your most thorough source for how to handle citations. Note that in a departure from previous house style using the term ibid. for just-cited works, CMOS 17th edition (and by extension, GUP) requires the use of shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies. 
+
+In regard to endnote locators, always place them at the end of sentences. Authors and copyeditors should move locators as appropriate, and combine multiple notes in a sentence into one end-of-sentence note. Never place endnote locators after the chapter title, chapter subtitle, or text heading.  
+
+"Forthcoming" or "in press" should be avoided in the bibliography. Copyeditors should query whether a publication date is available or the material is at press. 
+Additionally, we would suggest you use with a citation management software (such as [Zotero](zotero.org), which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
 
 # Composition and Proofreading
 
-* For hyphenated compounds, break at the end of the line at the hard hyphen only.
-* Stacks: mark hyphens at the end of four or more consecutive lines.
-* Orphans: do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
-* Widows: a paragraph that flows to the top of a new page should have a minimum of two lines on the new page. (A beginning paragraph with one line at the bottom of a page is permissible.)
-* Recto or verso page flow: elements in the front matter and back matter should begin on a new recto. Chapter openers in edited volumes will usually be right-hand starts, whereas single-author books have chapters starting recto or verso, as it flows.
-* Minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages.
-* Pages with only an illustration and no text should not contain a folio and running head.
-* Series pages do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
-* Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
+* **Bad Breaks:** For hyphenated compounds, break at the end of the line at the hard hyphen only. Attempt not to break on a person's name, unless doing so is the only way to avoid loose or tight lines.
+* **Stacks:** mark hyphens at the end of four or more consecutive lines and when phrases repeat on top of one another from line to line.
+* **Orphans:** do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
+* **Widows:** a paragraph that flows to the top of a new page should have a minimum of two lines on the new page. (A beginning paragraph with one line at the bottom of a page is permissible.)
+* **Recto or verso page flow:** elements in the front matter and back matter should begin on a new recto. Chapter openers in edited volumes will usually be right-hand starts, whereas single-author books have chapters starting recto or verso, as it flows.
+* **Tables and figures:** The minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages. Pages with only an illustration and no text should not contain a folio and running head. Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
+* **Series pages** do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
+
  
 # Preferred Spellings 
 
