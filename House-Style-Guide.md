@@ -112,7 +112,9 @@ In regard to endnote locators, always place them at the end of sentences. Author
 "Forthcoming" or "in press" should be avoided in the bibliography. Copyeditors should query whether a publication date is available or the material is at press. 
 Additionally, we would suggest you use with a citation management software (such as [Zotero](zotero.org), which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
 
-# Composition and Proofreading
+# Proofreading
+
+In addition to looking for typos, inconsistent spelling and capitalization, and incorrect or missing punctuation, please pay attention to the following composition items to ensure the quality of page proofs:
 
 * **Bad Breaks:** For hyphenated compounds, break at the end of the line at the hard hyphen only. Attempt not to break on a person's name, unless doing so is the only way to avoid loose or tight lines.
 * **Stacks:** mark hyphens at the end of four or more consecutive lines and when phrases repeat on top of one another from line to line.
