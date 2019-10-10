@@ -18,14 +18,12 @@ Apart from references, where italics should be used according to CMOS, these cha
 
 Many works require only one level of subhead throughout the text. Where more than one level is used, they are referred to as A-level, B-level, and C-level (we discourage going further except in the case of language textbooks). If you choose to use subheads, you'll need to designate levels using the tags `<A>`, `<B>`, `<C>` instead of bold, italics, and so forth. Subheads should follow logical progression, so do not skip levels (e.g., from A to C). Opening subheadings (e.g., Introduction) should be deleted to avoid redundancy. In general, subheads should not include sub-subheads (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) And do not stack subheadings, that is, have a B-level immediately following an A-level. Text should be inserted between the subheadings. For more on subhead levels and placement, see [CMOS 1.56](https://www.chicagomanualofstyle.org/book/ed17/part1/ch01/psec056.html).
 
-## Consistency
+## Consistency across Chapters
 
-For the ease of readers, we strongly encourage consistency across manuscripts. Below are a few areas to crosscheck organization:
-* If you have a subtitle for one chapter, please have a subtitle for all chapters. 
-* If you use an opening epigraph in one chapter, please use an opening epigraph in all chapters. 
-* Contributor bios should be uniform in style, length, and inclusion of elements. Do not include email addresses or other contact information.
+For the ease of readers, we strongly encourage consistency across chapters. For example, if you have a subtitle for one chapter, please have a subtitle for all chapters. If you use an opening epigraph in one chapter, please use an opening epigraph in all chapters. For multiauthor works, each contributor's bio should be uniform in style, length, and inclusion of elements (which should not include contact information).
 
 # Grammar, Usage, and Punctuation
+There are many schools of thought when it comes to grammar. We follow CMOS and Bryan A. Garner's _the Chicago Guide to Grammar, Usage, and Punctuation_. There are often exceptions to rules, however, and certain fields will punctuate/capitalize/italicize things differently. Please let your project editor know if there are specific consistent deviations from expected grammar or usage before making a global change to a manuscript.
 
 ## Spelling
 
@@ -83,15 +81,8 @@ For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.2
 * The term marine can be capitalized, contrary to CMOS, if the author prefers.
 * Following [CMOS 8.112](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec112.html), words such as army and navy are lowercased when standing alone, when used collectively in the plural, or when not part of an official title (e.g., “US Army” but "the army"). 
 
-## Source Citations
-CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
-* In a departure from previous house style using the term ibid. for just-cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies.
-* Do not use id. or supra.
-* Place endnote locators at the end of sentences. Move locators as appropriate, and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
-* Never place endnote locators after the chapter title, chapter subtitle, or text heading. 
-* "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
-
 ## Numbers
+
 * Spell out zero through one hundred ([CMOS 9.2](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec002.html)). Be aware of the exception to this rule ([CMOS 9.7](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec007.html)).
 * Elide digits according to [CMOS 9.61](https://www.chicagomanualofstyle.org/book/ed17/part2/ch09/psec061.html).
 * Use an en dash with number or date ranges.
@@ -99,6 +90,7 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * References in the text to illustrations or chapters should be in arabic numerals; part references can either be in roman or arabic, depending on the book’s style (e.g., chapter 2, part IV). See [CMOS 8.180](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec180.html).
 
 ## Abbreviations
+
 * Remove abbreviations that appear only once in the text from the list of abbreviations. 
 * Make sure a list of abbreviations is alphabetized by abbreviation.
 * Do not use i.e. or e.g. except parenthetically or in notes.
@@ -107,6 +99,7 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * We suggest that authors use “United States” for the noun and “US" for the modifier, although CMOS does permit US to be spelled out or abbreviated as a noun in the text (see [CMOS 10.32](https://www.chicagomanualofstyle.org/book/ed17/part2/ch10/psec032.html)). Whichever path authors take, they should be consistent in their decision.
 
 ## Languages other than English
+
 * Different punctuation and capitalization rules may apply depending on the language. See chapter 11 in CMOS for detailed guidelines, including punctuation rules, for specific languages.
 * For Arabic terms in transliteration, our preference is to use an open apostrophe (‘) in place of the ‘ayn and a closed apostrophe (’) in place of the hamza. See [CMOS 11.77](https://www.chicagomanualofstyle.org/book/ed17/part2/ch11/psec007.html). If the author uses superscript c consistently (c) for ‘ayn, consult with your editor before proceeding.
 * Use italics for isolated words and phrases from another language unless they appear in Webster’s or another standard English-language dictionary. If a word from another language becomes familiar through repeated use throughout a work, it need be italicized only on its first occurrence. See [CMOS 7.53](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec053.html).
@@ -114,7 +107,16 @@ CMOS is your most thorough source for how to handle citations. Additionally, we 
 * Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
-## Composition and Proofreading
+# Source Citations
+CMOS is your most thorough source for how to handle citations. Additionally, we would suggest you use with a citation management software (such as Zotero, which is free) to make the process a bit easier. Note that software is never correct one-hundred percent of the time, so will still require your careful attention.
+* In a departure from previous house style using the term ibid. for just-cited works, use shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies.
+* Do not use id. or supra.
+* Place endnote locators at the end of sentences. Move locators as appropriate, and combine multiple notes in a sentence into one end-of-sentence note, querying author if necessary.
+* Never place endnote locators after the chapter title, chapter subtitle, or text heading. 
+* "Forthcoming" should be avoided in the bibliography. Query whether a publication date is available or the material is at press.
+
+# Composition and Proofreading
+
 * For hyphenated compounds, break at the end of the line at the hard hyphen only.
 * Stacks: mark hyphens at the end of four or more consecutive lines.
 * Orphans: do not end a paragraph with a broken word on the last line or with a word and terminal punctuation that together have fewer than five characters. 
