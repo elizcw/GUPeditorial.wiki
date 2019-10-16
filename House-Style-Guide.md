@@ -130,7 +130,7 @@ In addition to looking for typos, inconsistent spelling and capitalization, and 
 
 acknowledgment  
 adviser (preferred over advisor)  
-African American (n., adj.)  
+African American (unhyphenated)  
 Alliance (when referring to NATO)  
 al-Qaeda (or follow style as set forth by authors); Al-Qaeda (when it begins a sentence)  
 appendixes (not appendices)  
