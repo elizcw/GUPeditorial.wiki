@@ -41,6 +41,7 @@ The press generally defers to _Merriam-Webster’s Collegiate Dictionary_, 11th 
 * Ellipses should be indicated by spaces and periods (" . . . ") rather than autoformatted ("…").
 * Do not use commas before Jr. and Sr.
 * Do not use periods with degrees or honorifics: PhD, SJ, CSC, OFM, and so on.
+* Use a hyphen rather than an en dash to indicate a relationship between two words (e.g., church-state relations, cost-benefit analysis, Goldwater-Nichols process)
 
 ## Quotations
 * Run-in quotes must consist of fewer than eighty words. Those above this word count should be made into block quotations. 
