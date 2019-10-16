@@ -144,32 +144,28 @@ buildup (n.)
 burden-sharing (n., adj.)  
   
 capacity-building (n., adj.)  
-capital; Capitol (building)  
+capital (as in a capital city); Capitol (as in the Washington, DC, building)  
 cease-fire (n., adj.)  
-cellphone  
+cell phone  
 Central Command (not preceded by the; but the US Central Command)  
 Charter (when referring to the UN Charter)  
 church (general)  
 Church (specific with Catholic, Polish, Spanish, etc.)  
-Church-state relationships  
-Coalition, the (referring to the United States and its allies in the Iraq war)  
-cold war (in the generic sense)  
+Coalition, the (referring to the United States and its allies in the Iraq war)    
 Cold War, the (referring to the conflict between the United States and Russia)  
-commander in chief  
-comprising (means embracing, so the whole comprises the parts)  
+commander in chief    
 conflict prevention (n., adj.)  
 conflict resolution (n., adj.)   
 Congress; congressional  
 conscientization  
-Constitution (US); constitutional  
-cost-benefit calculations  
+Constitution (US); constitutional    
 coprofessionals (closed)  
   
-data (sing.)  
+data (plural)  
 database  
 DC, as in Washington, DC (no periods)  
-decadelong  
-decision-maker (n.)  
+decade-long  
+decision maker (n.)  
 decision-making (n., adj.)  
   
 Earth, the (for scientific references)  
@@ -184,20 +180,19 @@ Exodus (specific to biblical, “Exodus motif”)
   
 firsthand  
 flare-up (n.)  
-follow-on  
+follow-on (n., adj.)     
 foreign policy maker  
 foreword  
 forgo (in the sense of forfeit, rather than forego)  
 Freedom Riders  
 Freedom Summer  
-front line (n.) / front-line (adj.)  
+front line (n.) / frontline (adj.)  
 full-scale  
   
 General Clark; Gen. Richard Clark  
 Gentile  
 Georgetown University Press; the press  
-global South  
-Goldwater-Nichols process (hyphenated; an en dash is not used here)  
+Global South    
 Greater Middle East  
 guarantors  
 Gulf War  
@@ -212,7 +207,8 @@ in-country
 industrial countries (rather than industrialized countries, except where the process of industrialization is being discussed)  
 Industrial Revolution, the  
 information age, the   
-Internet interstate  
+internet   
+interstate     
 intrastate   
 Iraqi army, the (lowercase because this is not its proper name)  
 Iron Curtain  
@@ -245,8 +241,8 @@ must read
 nation-building  
 nation-state  
   
-OK 
-online  
+OK  
+online     
 op-ed (n., adj.)  
 out of area (hyphenated only when used as an adj.)  
   
@@ -265,7 +261,7 @@ public policy (n., adj.)
   
 Qur’an (unless otherwise specified)  
   
-Rand Corporation  
+RAND Corporation  
 regionwide  
 reserves, the (reservists)  
 resolution (as in UN Security resolutions; uppercase only when referring to the name of a specific resolution, e.g., UN Security Council Resolution 1725)  
@@ -278,7 +274,6 @@ secretary-general (of the UN or other organizations; uppercase only when a title
 September 11, 2001; 9/11  
 Shi’ite (rather than Shiite)  
 standby  
-sub-rosa  
 sub-Saharan  
 Sun, the  
   
@@ -288,11 +283,11 @@ time frame
 titled (v.): to give a title to a publication (not entitled)  
 toward  
   
-UK (n., adj.)  
-UN (n., adj.; no periods)  
+United Kingdom (n.), UK (adj.)  
+United Nations (n.), UN (adj.)  
 undersecretary  
-under way (adj., adv.) / underway (n.)  
-United States (n.) / US (adj.)  
+under way (adj., adv.), underway (n.)  
+United States (n.), US (adj.)  
   
 war on terrorism  
 website (but the Web, because this is a proper name)  
@@ -310,3 +305,5 @@ yearlong
 _The Chicago Manual of Style_. 2017. Seventeenth edition. Chicago: The University of Chicago Press.
 
 Garner, Bryan A. 2016. _The Chicago Guide to Grammar, Usage, and Punctuation_. Chicago Guides to Writing, Editing, and Publishing. Chicago: The University of Chicago Press.
+
+_Merriam-Webster_. https://www.merriam-webster.com. 
