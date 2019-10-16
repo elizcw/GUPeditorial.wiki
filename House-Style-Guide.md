@@ -101,7 +101,7 @@ but
 * Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
-## Bias-free and Gender-Neutral Language
+## Bias-free and Gender-neutral Language
 As Garner (2016, 324) notes, avoiding bias in writing is about "maintaining credibility with a wide readership." Biased language distracts many readers and makes them less likely to accept the work as reliable. Therefore we ask that submissions avoid stereotypes or slighting allusions and use gender-neutral language in reference to unspecified or generic persons. For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
 
 # Source Citations
