@@ -104,6 +104,7 @@ Because of the sheer scope of capitalization, a discussion here will be limited 
 
 ## Titles and Degrees
 * Academic or civil titles are capitalized only when they precede the name (e.g., President George Washington, the president).
+* Religious titles are treated much like civil titles (e.g., the pope; Pope Francis; the papacy; papal).
 * For endorsement and epigraph attribution lines, generic academic or civil titles that “describe a person’s role or occupation” should be lowercased (CMOS [8.22](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec022.html), [8.28](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec028.html), [8.30](https://www.chicagomanualofstyle.org/book/ed17/part2/ch08/psec030.html)). Otherwise, academic or civil titles specific to a position should be capitalized (e.g., a named professorship or endowed chair). Below are examples (courtesy of CMOS):
 > Françoise Meltzer, professor of comparative literature  
 
