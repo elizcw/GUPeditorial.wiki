@@ -1,5 +1,7 @@
 This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the [_Chicago Manual of Style_](https://www.chicagomanualofstyle.org/home.html) (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein GUP-specific rules. For any items not covered or needing further clarification, contact your production editor.
 
+[[Manuscript Formatting]]
+
 ***
 
 # Manuscript Formatting
