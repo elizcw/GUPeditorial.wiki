@@ -22,9 +22,9 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 
 **[Source Citations](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#source-citations)**
 
-**[Proofreading](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#proofreading)
+**[Proofreading](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#proofreading)**
 
-**[Preferred Spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#preferred-spellings)
+**[Preferred Spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#preferred-spellings)**
 ***
 
 # Manuscript Formatting
