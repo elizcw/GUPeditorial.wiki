@@ -1,7 +1,30 @@
 This style guide is meant to assist GUP staff and authors as they write and edit material, from full-length manuscripts to short promotional pieces. Much of it draws on the [_Chicago Manual of Style_](https://www.chicagomanualofstyle.org/home.html) (CMOS, 17th edition)—your first reference for style and usage—but you will also find herein GUP-specific rules. For any items not covered or needing further clarification, contact your production editor.
 
-[[Manuscript Formatting]]
+**Contents:**
 
+**[Manuscript Formatting](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#manuscript-formatting)**
+* [Paragraph and Font Settings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#paragraph-and-font-settings)
+* [Italics, Boldfacing, and Underlining](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#italics-boldfacing-and-underlining)
+* [Subheadings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#subheadings)
+* [Consistency across Chapters](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#consistency-across-chapters)
+
+**[Grammar, Usage, and Punctuation](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#grammar-usage-and-punctuation)**
+*  [Spelling](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#spelling)
+*  [Punctuation](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#punctuation)
+*  [Quotations](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#quotations)
+*  [Capitalization](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#capitalization)
+*  [Numbers](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#numbers)
+*  [Abbreviations](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#abbreviations)
+*  [Titles and Degrees](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#titles-and-degrees)
+*  [Military](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#military)
+*  [Languages other than English](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#languages-other-than-english)
+*  [Bias-free and Gender-neutral Language](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#bias-free-and-gender-neutral-language)
+
+**[Source Citations](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#source-citations)**
+
+**[Proofreading](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#proofreading)
+
+**[Preferred Spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#preferred-spellings)
 ***
 
 # Manuscript Formatting
