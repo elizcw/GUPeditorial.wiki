@@ -323,6 +323,7 @@ website (but the Web, because this is a proper name)
 win-win situation  
 world-collapse (n.)  
 worldview (n.)  
+world languages (versus _foreign languages_)
   
 yearlong    
 
