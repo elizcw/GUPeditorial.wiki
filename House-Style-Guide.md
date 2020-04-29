@@ -189,6 +189,7 @@ Congress; congressional
 conscientization  
 Constitution (US); constitutional    
 coprofessionals (closed)  
+cybersecurity (n., adj.)
   
 data (plural)  
 database  
