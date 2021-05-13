@@ -132,11 +132,19 @@ but
 * Punctuation, accents and diacritics, and capitalization should follow the norms of the language in which the text is written. 
 * When indexes include names beginning with al-, alphabetize according to the first letter after the prefix. Include a headnote. 
 
-## Bias-free and Gender-neutral Language
-As Garner (2016, 324) notes, avoiding bias in writing is about "maintaining credibility with a wide readership." Biased language distracts many readers and makes them less likely to accept the work as reliable. Therefore we ask that submissions avoid stereotypes or slighting allusions and use gender-neutral language in reference to unspecified or generic persons. For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html).
+## Bias-Free Language
+As Garner (2016, 324) notes, avoiding bias in writing is about "maintaining credibility with a wide readership." Biased language distracts many readers and makes them less likely to accept the work as reliable. Therefore we ask that submissions avoid stereotypes or slighting allusions and use gender-neutral language in reference to unspecified or generic persons. For elegant solutions on how to rewrite for gender neutrality, consult [CMOS 5.255](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec255.html). See also [CMOS 5.254](https://www.chicagomanualofstyle.org/book/ed17/part2/ch05/psec254.html). APA's [Bias-Free Language Guide](https://apastyle.apa.org/style-grammar-guidelines/bias-free-language) is an excellent resource.
+
+### Gender-Neutral Language
 * Following [Merriam-Webster](https://www.merriam-webster.com/dictionary/they), it is perfectly acceptable to use the singular _they_ as a generic third-person singular pronoun in English. (Note this is a slight deviation from [CMOS 5.48](https://chicagomanualofstyle.org/book/ed17/part2/ch05/psec048.html) but in accordance with current trends.) 
 * A person’s stated preference for a specific pronoun should always be used ([CMOS 5.48](https://chicagomanualofstyle.org/book/ed17/part2/ch05/psec048.html)).
 
+### Race and Ethnicity
+As APA's Bias Free Language guide [notes](https://apastyle.apa.org/style-grammar-guidelines/bias-free-language/racial-ethnic-minorities), "terms used to refer to racial and ethinic groups continue to change over time. One reason for this is simply personal preference; preferred designations are as varied as the people they name. Another reason is that designations can become dated over time and may hold negative connotations." We ask that authors and editors be sensitive and specific when it comes to broad group labels, and to respect the language people use to describe themselves.
+
+Following CMOS 8.38, names of ethnic and national groups are capitalized. Adjectives associated with these names are also capitalized. _Black_ is always capitalized when referring to race or ethnic identity, following the second entry's first spelling in [Merriam-Webster](https://www.merriam-webster.com/dictionary/black). The term _white_/_White_ may be capitalized as a matter of editorial consistency, as CMOS notes. This choice, however, is left up to the individual authors and volume editors as the context of the usage and will inform this decision.
+
+All authors and editors should be alert to the use of words that are implicity ethnocentric and to racial stereotypes. Phrasing should not give the impression that the culture of any group is homogenous. 
 
 # Source Citations
 CMOS provides two different ways to cite sources: the notes and bibliography system and the author-date system. GUP only accepts these two systems. CMOS is your most thorough source for how to handle citations. Note that in a departure from previous house style using the term ibid. for just-cited works, CMOS 17th edition (and by extension, GUP) requires the use of shortened citations instead (see [CMOS 14.34](https://www.chicagomanualofstyle.org/book/ed17/part3/ch14/psec034.html)). Following this rule, do not include the book or article title, only the author's last name and page number, if it applies. 
