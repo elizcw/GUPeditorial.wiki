@@ -22,7 +22,7 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 *  [Titles and Degrees](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#titles-and-degrees)
 *  [Military](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#military)
 *  [Languages other than English](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#languages-other-than-english)
-*  [Bias-Free and Gender-Neutral Language](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#bias-free-and-gender-neutral-language)
+*  [Bias-Free and Gender-Neutral Language](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide/_edit#bias-free-language)
 
 **[Source Citations](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#source-citations)**
 
