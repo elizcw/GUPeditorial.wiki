@@ -166,7 +166,22 @@ In addition to looking for typos, inconsistent spelling and capitalization, and 
 * **Tables and figures:** The minimum number of typeset lines between or below tables or figures is five. Tables and figures are best placed at the top or bottom of pages. Pages with only an illustration and no text should not contain a folio and running head. Include continued notices for tables that continue from a recto to a verso page. When a table of more than two pages appears in the text, include a “text continues on page ____” notice at the bottom of the first page of the table.
 * **Series pages** do not need to follow the style of other front matter elements. Some of our series pages are quite long and require a reduced point size and tight leading to fit on two pages. If you are unable to fit the series page material onto two pages even with these accommodations, ask for instruction.
 
- 
+# Marketing Copy
+_This section is currently being drafted and is not final._
+In marketing copy, which includes blurbs, catalog descriptions, taglines, back cover copy, and author bios, the following guidelines should be applied: 
+
+## Blurbs 
+Blurbs should be edited for grammar and sense. If more than one ellipsis is required, edits to abbreviate the endorsement should be sent to the blurber for approval; the ellipses, in this case, would not appear in marketing copy but instead be made "silently." Blurber bylines should follow the following format: Name, author of _Book Title_, job title, Organization. If the blurb comes from a news outlet that begins with _The_, drop the first word. If the blurber is well-known in general or in their field, a job title is not necessarily needed. 
+
+**Examples:**
+
+> "Francis Fukuyama is, without doubt, one of the most influential political scientists of the post–Cold War period. There is hardly anyone who has not heard of his _The End of History and the Last Man_." ― Branko Milanovic, author of _Capitalism, Alone_
+
+> "The result of their tireless efforts is a rich journey through two centuries of Washington, DC—and American—history, as lived by George Pointer and his descendants.”—Faith Mitchell, fellow, the Urban Institute
+
+> “A great basketball book.”—_New York Times_
+
+
 # Preferred Spellings 
 
 acknowledgment  
