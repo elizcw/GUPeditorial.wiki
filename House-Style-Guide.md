@@ -28,6 +28,8 @@ This style guide is meant to assist GUP staff and authors as they write and edit
 
 **[Proofreading](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#proofreading)**
 
+**[Marketing Copy](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#marketing-copy)**
+
 **[Preferred Spellings](https://github.com/elizcw/GUPeditorial/wiki/House-Style-Guide#preferred-spellings)**
 ***
 
@@ -185,6 +187,7 @@ Blurbs should be edited for grammar and sense. If more than one ellipsis is requ
 # Preferred Spellings 
 
 acknowledgment  
+ACTFL scale (individual levels are also capitalized; e.g., "the Intermediate level on the ACTFL scale")
 adviser (preferred over advisor)  
 African American (unhyphenated)  
 Alliance (when referring to NATO)  
