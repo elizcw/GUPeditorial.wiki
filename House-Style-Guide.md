@@ -187,7 +187,7 @@ Blurbs should be edited for grammar and sense. If more than one ellipsis is requ
 # Preferred Spellings 
 
 acknowledgment  
-ACTFL scale (individual levels are also capitalized; e.g., "the Intermediate level on the ACTFL scale")
+ACTFL scale (individual levels are also capitalized; e.g., "the Intermediate level on the ACTFL scale")   
 adviser (preferred over advisor)  
 African American (unhyphenated)  
 Alliance (when referring to NATO)  
