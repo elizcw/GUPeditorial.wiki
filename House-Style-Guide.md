@@ -192,7 +192,7 @@ adviser (preferred over advisor)
 African American (unhyphenated)  
 Alliance (when referring to NATO)  
 al-Qaeda (or follow style as set forth by authors); Al-Qaeda (when it begins a sentence)  
-antisemite (following the [Anti-Defamation League's preference](https://www.adl.org/spelling))
+antisemite (following the [Anti-Defamation League's preference](https://www.adl.org/spelling))  
 appendixes (not appendices)  
 Army, the (US); but armies, armed forces, a nation and its army  
   
